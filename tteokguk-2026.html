@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>농협유통 홍보팀 · 2026 설 떡국 기획기사 목차</title>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root {
+  --ground: #F5F7FC;
+  --card: #FFFFFF;
+  --fill: #EFF3FA;
+  --line: #E2E7F0;
+  --text: #141822;
+  --quiet: #4A5464;
+  --faint: #758092;
+  --accent: #173B7A;
+  --font-display: 'Pretendard Variable', 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --font-sans: 'Pretendard Variable', 'Pretendard', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
+  --c-co-fg: #1555B0; --c-co-bg: #E2EEFF; --c-co-bdr: #B2CEF8;
+  --c-nh-fg: #0E747A; --c-nh-bg: #DFF4F5; --c-nh-bdr: #A2D6DA;
+  --c-po-fg: #C25E00; --c-po-bg: #FFF0DE; --c-po-bdr: #F2CCA2;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #0F131B; --card: #191F2B; --fill: rgb(255 255 255 / .08);
+    --line: rgb(255 255 255 / .12); --text: #F3F5FA; --quiet: #B8C0CF; --faint: #8490A4; --accent: #7FB2F5;
+    --c-co-fg: #7CB4FF; --c-co-bg: #1B2C47; --c-co-bdr: #2D4A75;
+    --c-nh-fg: #6AD2D8; --c-nh-bg: #163034; --c-nh-bdr: #265056;
+    --c-po-fg: #F5AA5B; --c-po-bg: #362518; --c-po-bdr: #5B3E25;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--ground); color: var(--text);
+  font-family: var(--font-sans); font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased; letter-spacing: -0.012em;
+  word-break: keep-all; overflow-wrap: break-word; padding-bottom: 48px;
+}
+.wrap { width: 100%; max-width: 860px; margin: 0 auto; padding: 18px 14px 0; }
+.toc-sheet {
+  background: var(--card); border-radius: 20px; overflow: hidden;
+  box-shadow: 0 6px 24px rgb(23 59 122 / .07);
+}
+.head {
+  background: linear-gradient(155deg, #173B7A 0%, #2B62B8 100%);
+  border-top: 5px solid #F4C542; color: #FFFFFF; padding: 24px 20px 20px;
+}
+.eyebrow {
+  font-size: 13px; font-weight: 700; color: #FDE58F;
+  letter-spacing: 0.02em; margin-bottom: 6px;
+}
+.head h1 {
+  margin: 0; font-family: var(--font-display); font-size: 28px;
+  font-weight: 900; line-height: 1.24; letter-spacing: -0.035em;
+}
+.head-sub { margin: 8px 0 0; font-size: 14px; font-weight: 500; color: rgb(255 255 255 / .9); }
+.stats {
+  margin-top: 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+}
+.stat-pill {
+  background: rgb(255 255 255 / .14); border: 1px solid rgb(255 255 255 / .24);
+  border-radius: 12px; padding: 10px 8px; text-align: center;
+}
+.stat-num { font-size: 19px; font-weight: 800; line-height: 1.2; color: #FFFFFF; }
+.stat-label { font-size: 11.5px; font-weight: 600; color: #FDE58F; margin-top: 2px; }
+@media (max-width: 480px) {
+  .head { padding: 20px 14px 16px; }
+  .head h1 { font-size: 23px; }
+  .stat-num { font-size: 17px; }
+}
+.toc-body { padding: 14px; display: flex; flex-direction: column; gap: 14px; }
+.cat-box { border: 1px solid var(--cat-bdr); border-radius: 14px; overflow: hidden; background: var(--card); }
+.cat-head {
+  background: var(--cat-bg); color: var(--cat-fg); padding: 10px 14px;
+  display: flex; align-items: center; justify-content: space-between;
+  font-family: var(--font-display); font-size: 16px; font-weight: 800; letter-spacing: -0.025em;
+}
+.cat-count {
+  background: var(--card); color: var(--cat-fg); border: 1px solid var(--cat-bdr);
+  border-radius: 999px; padding: 2px 10px; font-family: var(--font-sans); font-size: 12px; font-weight: 700;
+}
+.toc-row {
+  display: flex; align-items: flex-start; gap: 10px; padding: 12px 14px;
+  text-decoration: none; color: inherit; border-top: 1px solid var(--line);
+  transition: background 120ms ease;
+}
+.toc-row:hover { background: var(--fill); }
+.toc-num {
+  flex: 0 0 26px; font-family: var(--font-display); font-weight: 800;
+  color: var(--cat-fg); font-size: 14.5px; line-height: 1.48;
+}
+.toc-text { flex: 1 1 auto; min-width: 0; }
+.toc-title { font-size: 14.5px; font-weight: 700; line-height: 1.46; color: var(--text); }
+.toc-meta {
+  margin-top: 4px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+  font-size: 12px; color: var(--faint); font-weight: 500;
+}
+.badge {
+  display: inline-flex; align-items: center; padding: 1px 7px; border-radius: 999px;
+  background: var(--cat-bg); color: var(--cat-fg); border: 1px solid var(--cat-bdr);
+  font-size: 11px; font-weight: 700; line-height: 1.5;
+}
+.toc-arrow {
+  flex: 0 0 auto; align-self: center; font-size: 12px; font-weight: 700;
+  color: var(--cat-fg); white-space: nowrap;
+}
+.cat-co { --cat-fg: var(--c-co-fg); --cat-bg: var(--c-co-bg); --c-bdr: var(--c-co-bdr); }
+.cat-nh { --cat-fg: var(--c-nh-fg); --cat-bg: var(--c-nh-bg); --c-bdr: var(--c-nh-bdr); }
+.cat-po { --cat-fg: var(--c-po-fg); --cat-bg: var(--c-po-bg); --c-bdr: var(--c-po-bdr); }
+.note-box {
+  margin-top: 14px; padding: 11px 14px; border-radius: 12px;
+  background: var(--card); border: 1px solid var(--line);
+  font-size: 12px; line-height: 1.55; color: var(--quiet);
+}
+.footer {
+  margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--line);
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  font-size: 12.5px; color: var(--faint); font-weight: 500;
+}
+.png-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: var(--card); color: var(--quiet);
+  font: inherit; font-size: 12px; font-weight: 600;
+  padding: 7px 14px; cursor: pointer; text-decoration: none;
+  transition: background 120ms ease, color 120ms ease;
+}
+.png-btn:hover { background: var(--fill); color: var(--accent); border-color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <main class="toc-sheet">
+    <header class="head">
+      <div class="eyebrow">농협유통 홍보팀</div>
+      <h1>2026 설 떡국 기획기사 목차</h1>
+      <p class="head-sub">2026.12.28 ~ 12.31 보도 기준 · 원문 링크 모음</p>
+      <div class="stats">
+        <div class="stat-pill"><div class="stat-num">16건</div><div class="stat-label">총 보도</div></div>
+        <div class="stat-pill"><div class="stat-num">13곳</div><div class="stat-label">보도 매체</div></div>
+        <div class="stat-pill"><div class="stat-num">1건</div><div class="stat-label">지면 (세계일보)</div></div>
+      </div>
+    </header>
+    <div class="toc-body">
+      <section class="cat-box cat-co"><div class="cat-head"><span>기획·일반 기사</span><span class="cat-count">8건 · 8개 매체</span></div><a class="toc-row" href="https://www.segye.com/newsView/20261228513692" target="_blank" rel="noopener noreferrer"><span class="toc-num">01</span><span class="toc-text"><div class="toc-title">“정미년 새해 우리 쌀로 만든 ‘떡국떡’ 맛보세요”</div><div class="toc-meta"><span>세계일보</span><span>·</span><span>2026.12.28 23:00</span><span class="badge">지면 A15면 1단</span></div></span><span class="toc-arrow">원문 ↗</span></a><a class="toc-row" href="https://cooknchefnews.com/news/view/1065557686626113" target="_blank" rel="noopener noreferrer"><span class="toc-num">02</span><span class="toc-text"><div class="toc-title">농협유통, 새해맞이 ‘우리 쌀 떡국떡’</div><div class="toc-meta"><span>쿡앤셰프</span><span>·</span><span>2026.12.30 11:17</span></div></span><span class="toc-arrow">원문 ↗</span></a><a class="toc-row" href="https://www.ajunews.com/view/20261228233638163" target="_blank" rel="noopener noreferrer"><span class="toc-num">03</span><span class="toc-text"><div class="toc-title">농협유통, 정미년 새해 우리 쌀로 만든 떡국 드세요!</div><div class="toc-meta"><span>아주경제</span><span>·</span><span>2026.12.28 23:37</span></div></span><span class="toc-arrow">원문 ↗</span></a><a class="toc-row" href="https://www.nongmin.com/article/20261228500084" target="_blank" rel="noopener noreferrer"><span class="toc-num">04</span><span class="toc-text"><div class="toc-title">“우리쌀 떡국으로 새해 맞이하세요”</div><div class="toc-meta"><span>농민신문</span><span>·</span><span>2026.12.28 09:44</span></div></span><span class="toc-arrow">원문 ↗</span></a><a class="toc-row" href="https://thetracker.co.kr/View.aspx?No=4376077" target="_blank" rel="noopener noreferrer"><span class="toc-num">05</span><span class="toc-text"><div class="toc-title">농협유통, 새해 맞아 국산 쌀 떡국떡 판매…쌀 가공식품 소비 촉진</div><div class="toc-meta"><span>더트래커</span><span>·</span><span>2026.12.28 09:45</span></div></span><span class="toc-arrow">원문 ↗</span></a><a class="toc-row" href="https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065569751794629" target="_blank" rel="noopener noreferrer"><span class="toc-num">06</span><span class="toc-text"><div class="toc-title">밥상 넘어 디저트까지…농협유통, 우리 쌀 소비 저변 확대</div><div class="toc-meta"><span>메가경제</span><span>·</span><span>2026.12.28 08:35</span></div></span><span class="toc-arrow">원문 ↗</span></a><a class="toc-row" href="https://www.pinpointnews.co.kr/news/articleView.html?idxno=518166" target="_blank" rel="noopener noreferrer"><span class="toc-num">07</span><span class="toc-text"><div class="toc-title">농협유통, 새해 맞아 국산 쌀 떡국떡 선보여</div><div class="toc-meta"><span>핀포인트뉴스</span><span>·</span><span>2026.12.28 08:01</span></div></span><span class="toc-arrow">원문 ↗</span></a><a class="toc-row" href="https://www.thefairnews.co.kr/news/articleView.html?idxno=98989" target="_blank" rel="noopener noreferrer"><span class="toc-num">08</span><span class="toc-text"><div class="toc-title">정미년 새해 식탁 ‘우리 쌀 떡국’으로 채운다…농협유통, 소비 촉진 행보</div><div class="toc-meta"><span>더페어</span><span>·</span><span>2026.12.28 07:39</span></div></span><span class="toc-arrow">원문 ↗</span></a></section><section class="cat-box cat-nh"><div class="cat-head"><span>포토·통신사 보도</span><span class="cat-count">7건 · 4개 매체</span></div><a class="toc-row" href="https://www.newsis.com/view/NISI20261228_0002332404" target="_blank" rel="noopener noreferrer"><span class="toc-num">09</span><span class="toc-text"><div class="toc-title">새해 맞이 떡국떡 준비하세요</div><div class="toc-meta"><span>뉴시스</span><span>·</span><span>2026.12.28 08:00</span><span class="badge">포토 ①</span></div></span><span class="toc-arrow">원문 ↗</span></a><a class="toc-row" href="https://www.newsis.com/view/NISI20261228_0002332405" target="_blank" rel="noopener noreferrer"><span class="toc-num">10</span><span class="toc-text"><div class="toc-title">우리 쌀로 만든 떡국떡 어떠세요?</div><div class="toc-meta"><span>뉴시스</span><span>·</span><span>2026.12.28 08:00</span><span class="badge">포토 ②</span></div></span><span class="toc-arrow">원문 ↗</span></a><a class="toc-row" href="https://www.newsis.com/view/NISI20261228_0002332406" target="_blank" rel="noopener noreferrer"><span class="toc-num">11</span><span class="toc-text"><div class="toc-title">우리 쌀로 만든 떡국떡 어떠세요?</div><div class="toc-meta"><span>뉴시스</span><span>·</span><span>2026.12.28 08:00</span><span class="badge">포토 ③</span></div></span><span class="toc-arrow">원문 ↗</span></a><a class="toc-row" href="https://www.newsis.com/view/NISI20261228_0002332407" target="_blank" rel="noopener noreferrer"><span class="toc-num">12</span><span class="toc-text"><div class="toc-title">새해 맞이 떡국떡 준비하세요</div><div class="toc-meta"><span>뉴시스</span><span>·</span><span>2026.12.28 08:00</span><span class="badge">포토 ④</span></div></span><span class="toc-arrow">원문 ↗</span></a><a class="toc-row" href="https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=03365286645683112" target="_blank" rel="noopener noreferrer"><span class="toc-num">13</span><span class="toc-text"><div class="toc-title">[포토] 농협유통, 우리쌀 떡국떡으로 쌀 소비 캠페인</div><div class="toc-meta"><span>이데일리</span><span>·</span><span>2026.12.28 15:27</span><span class="badge">포토</span></div></span><span class="toc-arrow">원문 ↗</span></a><a class="toc-row" href="https://www.viva100.com/article/20261228500033" target="_blank" rel="noopener noreferrer"><span class="toc-num">14</span><span class="toc-text"><div class="toc-title">[포토]농협 하나로마트 “새해 우리 쌀 떡국떡 맛보세요”</div><div class="toc-meta"><span>브릿지경제</span><span>·</span><span>2026.12.28 08:02</span><span class="badge">포토</span></div></span><span class="toc-arrow">원문 ↗</span></a><a class="toc-row" href="https://localsegye.co.kr/news/view/1065569499586454" target="_blank" rel="noopener noreferrer"><span class="toc-num">15</span><span class="toc-text"><div class="toc-title">[포토] 농협유통, 정미년 새해 우리 쌀로 만든 떡국 드세요!</div><div class="toc-meta"><span>로컬세계</span><span>·</span><span>2026.12.28 08:33</span><span class="badge">포토</span></div></span><span class="toc-arrow">원문 ↗</span></a></section><section class="cat-box cat-po"><div class="cat-head"><span>종합 단신 포함</span><span class="cat-count">1건 · 1개 매체</span></div><a class="toc-row" href="https://www.businessplus.kr/news/articleView.html?idxno=122144" target="_blank" rel="noopener noreferrer"><span class="toc-num">16</span><span class="toc-text"><div class="toc-title">[잘먹잘살+]bhc·CJ제일제당·해태제과·대상·hy·동원그룹·홈플러스익스프레스·농협유통·GS25·세븐일레븐·올가홀푸드</div><div class="toc-meta"><span>비즈니스플러스</span><span>·</span><span>2026.12.28 10:54</span><span class="badge">종합단신</span></div></span><span class="toc-arrow">원문 ↗</span></a></section>
+    </div>
+  </main>
+  <div class="note-box">집계 제외(원본 기사 단순 전재·포털): 농사로(농민신문), 캐시피드(아주경제), Beloud(세계일보)</div>
+  <footer class="footer">
+    <span>농협유통 홍보팀</span>
+    <button type="button" class="png-btn" onclick="saveA4Png()">목차 출력 (A4 PNG 저장)</button>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var QR_ROWS = ["111111100111010011111111101111111", "100000100111101100001110101000001", "101110101110101110001101101011101", "101110101111011101110010001011101", "101110101001010010010011001011101", "100000101110100100101100001000001", "111111101010101010101010101111111", "000000001100000110010101000000000", "101111100101111111010001001111100", "110011011101111010111111101101101", "110000101101001111101110111010110", "001110000010100100101101010011101", "100001110001100011110010110111011", "110100001001000011011001101100011", "010101100010110101101100011101110", "001100010111001100001111111111100", "111110101101011001000000010110001", "001100000111010010110111101101101", "000001101001101110100110011110100", "011001011001010010110111001111101", "101000110000111101101011010111000", "101100000100111010011101001001001", "101111111000000100001010011111010", "100010010000010010011101011010101", "101110101110100001001000111110011", "000000001111001010010010100010101", "111111100001000101100011101010110", "100000101101100010100111100011110", "101110101111111001110010111111010", "101110101100001000011100110011011", "101110101010011101101011001101000", "100000100110100010110101010011100", "111111101110111101111001110100010"];
+  var SECTIONS = [{"key": "co", "name": "기획·일반 기사", "subtitle": "8건 · 8개 매체", "fg": "#1555B0", "bg": "#E2EEFF", "bdr": "#B2CEF8", "items": [{"press": "세계일보", "date": "2026.12.28 23:00", "badge": "지면 A15면 1단", "title": "“정미년 새해 우리 쌀로 만든 ‘떡국떡’ 맛보세요”", "url": "https://www.segye.com/newsView/20261228513692"}, {"press": "쿡앤셰프", "date": "2026.12.30 11:17", "badge": "", "title": "농협유통, 새해맞이 ‘우리 쌀 떡국떡’", "url": "https://cooknchefnews.com/news/view/1065557686626113"}, {"press": "아주경제", "date": "2026.12.28 23:37", "badge": "", "title": "농협유통, 정미년 새해 우리 쌀로 만든 떡국 드세요!", "url": "https://www.ajunews.com/view/20261228233638163"}, {"press": "농민신문", "date": "2026.12.28 09:44", "badge": "", "title": "“우리쌀 떡국으로 새해 맞이하세요”", "url": "https://www.nongmin.com/article/20261228500084"}, {"press": "더트래커", "date": "2026.12.28 09:45", "badge": "", "title": "농협유통, 새해 맞아 국산 쌀 떡국떡 판매…쌀 가공식품 소비 촉진", "url": "https://thetracker.co.kr/View.aspx?No=4376077"}, {"press": "메가경제", "date": "2026.12.28 08:35", "badge": "", "title": "밥상 넘어 디저트까지…농협유통, 우리 쌀 소비 저변 확대", "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065569751794629"}, {"press": "핀포인트뉴스", "date": "2026.12.28 08:01", "badge": "", "title": "농협유통, 새해 맞아 국산 쌀 떡국떡 선보여", "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518166"}, {"press": "더페어", "date": "2026.12.28 07:39", "badge": "", "title": "정미년 새해 식탁 ‘우리 쌀 떡국’으로 채운다…농협유통, 소비 촉진 행보", "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98989"}]}, {"key": "nh", "name": "포토·통신사 보도", "subtitle": "7건 · 4개 매체", "fg": "#0E747A", "bg": "#DFF4F5", "bdr": "#A2D6DA", "items": [{"press": "뉴시스", "date": "2026.12.28 08:00", "badge": "포토 ①", "title": "새해 맞이 떡국떡 준비하세요", "url": "https://www.newsis.com/view/NISI20261228_0002332404"}, {"press": "뉴시스", "date": "2026.12.28 08:00", "badge": "포토 ②", "title": "우리 쌀로 만든 떡국떡 어떠세요?", "url": "https://www.newsis.com/view/NISI20261228_0002332405"}, {"press": "뉴시스", "date": "2026.12.28 08:00", "badge": "포토 ③", "title": "우리 쌀로 만든 떡국떡 어떠세요?", "url": "https://www.newsis.com/view/NISI20261228_0002332406"}, {"press": "뉴시스", "date": "2026.12.28 08:00", "badge": "포토 ④", "title": "새해 맞이 떡국떡 준비하세요", "url": "https://www.newsis.com/view/NISI20261228_0002332407"}, {"press": "이데일리", "date": "2026.12.28 15:27", "badge": "포토", "title": "[포토] 농협유통, 우리쌀 떡국떡으로 쌀 소비 캠페인", "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03365286645683112"}, {"press": "브릿지경제", "date": "2026.12.28 08:02", "badge": "포토", "title": "[포토]농협 하나로마트 “새해 우리 쌀 떡국떡 맛보세요”", "url": "https://www.viva100.com/article/20261228500033"}, {"press": "로컬세계", "date": "2026.12.28 08:33", "badge": "포토", "title": "[포토] 농협유통, 정미년 새해 우리 쌀로 만든 떡국 드세요!", "url": "https://localsegye.co.kr/news/view/1065569499586454"}]}, {"key": "po", "name": "종합 단신 포함", "subtitle": "1건 · 1개 매체", "fg": "#C25E00", "bg": "#FFF0DE", "bdr": "#F2CCA2", "items": [{"press": "비즈니스플러스", "date": "2026.12.28 10:54", "badge": "종합단신", "title": "[잘먹잘살+]bhc·CJ제일제당·해태제과·대상·hy·동원그룹·홈플러스익스프레스·농협유통·GS25·세븐일레븐·올가홀푸드", "url": "https://www.businessplus.kr/news/articleView.html?idxno=122144"}]}];
+  var EXCLUDED_NOTE = "집계 제외(원본 기사 단순 전재·포털): 농사로(농민신문), 캐시피드(아주경제), Beloud(세계일보)";
+
+  function drawRoundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+
+  function truncate(ctx, text, maxW) {
+    if (ctx.measureText(text).width <= maxW) return text;
+    var s = text;
+    while (s.length > 0 && ctx.measureText(s + "…").width > maxW) s = s.slice(0, -1);
+    return s + "…";
+  }
+
+  window.saveA4Png = function () {
+    var W = 1654, H = 2339;
+    var c = document.createElement("canvas");
+    c.width = W; c.height = H;
+    var ctx = c.getContext("2d");
+    var SANS = "'Pretendard Variable','Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif";
+
+    ctx.fillStyle = "#F5F7FC";
+    ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = "#FFFFFF";
+    ctx.fillRect(50, 44, W - 100, H - 88);
+
+    // Header gradient
+    var grad = ctx.createLinearGradient(50, 44, W - 50, 310);
+    grad.addColorStop(0, "#173B7A");
+    grad.addColorStop(1, "#2B62B8");
+    ctx.fillStyle = grad;
+    ctx.fillRect(50, 44, W - 100, 260);
+    ctx.fillStyle = "#F4C542";
+    ctx.fillRect(50, 44, W - 100, 12);
+
+    // QR top right inside header
+    var qrN = QR_ROWS.length;
+    var qrBox = 196;
+    var quiet = 4;
+    var cell = qrBox / (qrN + quiet * 2);
+    var qx = W - 96 - qrBox;
+    var qy = 74;
+    ctx.fillStyle = "#FFFFFF";
+    drawRoundRect(ctx, qx, qy, qrBox, qrBox, 10);
+    ctx.fill();
+    ctx.fillStyle = "#141822";
+    for (var r = 0; r < qrN; r++) {
+      for (var col = 0; col < qrN; col++) {
+        if (QR_ROWS[r][col] === "1") {
+          ctx.fillRect(Math.floor(qx + (col + quiet) * cell), Math.floor(qy + (r + quiet) * cell), Math.ceil(cell), Math.ceil(cell));
+        }
+      }
+    }
+    ctx.fillStyle = "#FDE58F";
+    ctx.font = "700 18px " + SANS;
+    ctx.textAlign = "center";
+    ctx.fillText("기사 링크 바로가기", qx + qrBox / 2, qy + qrBox + 24);
+    ctx.textAlign = "left";
+
+    // Header text
+    ctx.fillStyle = "#FDE58F";
+    ctx.font = "700 28px " + SANS;
+    ctx.fillText("농협유통 홍보팀", 96, 118);
+    ctx.fillStyle = "#FFFFFF";
+    ctx.font = "900 58px " + SANS;
+    ctx.fillText("2026 설 떡국 기획기사 목차", 96, 198);
+    ctx.fillStyle = "rgba(255,255,255,0.92)";
+    ctx.font = "600 28px " + SANS;
+    ctx.fillText("2026.12.28 ~ 12.31  |  총 16건 · 13개 매체  |  지면 1건 (세계일보 A15면 1단)", 96, 258);
+
+    // Body sections
+    var y = 338;
+    var globalNo = 1;
+    var left = 96, boxW = W - 192;
+
+    SECTIONS.forEach(function (sec) {
+      var headH = 56;
+      var rowH = 82;
+      var boxH = headH + sec.items.length * rowH;
+
+      drawRoundRect(ctx, left, y, boxW, boxH, 16);
+      ctx.fillStyle = "#FFFFFF";
+      ctx.fill();
+      ctx.lineWidth = 2;
+      ctx.strokeStyle = sec.bdr;
+      ctx.stroke();
+
+      ctx.save();
+      drawRoundRect(ctx, left, y, boxW, boxH, 16);
+      ctx.clip();
+      ctx.fillStyle = sec.bg;
+      ctx.fillRect(left, y, boxW, headH);
+      ctx.restore();
+
+      ctx.fillStyle = sec.fg;
+      ctx.font = "800 30px " + SANS;
+      ctx.fillText(sec.name, left + 26, y + 38);
+      ctx.font = "700 22px " + SANS;
+      ctx.textAlign = "right";
+      ctx.fillText(sec.subtitle, left + boxW - 26, y + 36);
+      ctx.textAlign = "left";
+
+      sec.items.forEach(function (it, idx) {
+        var ry = y + headH + idx * rowH;
+        ctx.strokeStyle = "#E2E7F0";
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(left + 20, ry);
+        ctx.lineTo(left + boxW - 20, ry);
+        ctx.stroke();
+
+        var numStr = (globalNo < 10 ? "0" : "") + globalNo;
+        globalNo++;
+        ctx.fillStyle = sec.fg;
+        ctx.font = "800 25px " + SANS;
+        ctx.fillText(numStr, left + 26, ry + 36);
+
+        var titleText = it.title;
+        ctx.fillStyle = "#141822";
+        ctx.font = "700 25px " + SANS;
+        ctx.fillText(truncate(ctx, titleText, boxW - 110), left + 76, ry + 36);
+
+        var meta = it.press + " · " + it.date + (it.badge ? " · " + it.badge : "");
+        ctx.fillStyle = it.badge && it.badge.indexOf("지면") >= 0 ? sec.fg : "#687385";
+        ctx.font = (it.badge && it.badge.indexOf("지면") >= 0 ? "700" : "500") + " 20px " + SANS;
+        ctx.fillText(meta, left + 76, ry + 66);
+      });
+
+      y += boxH + 24;
+    });
+
+    // Excluded note
+    ctx.fillStyle = "#5A6577";
+    ctx.font = "500 21px " + SANS;
+    ctx.fillText(EXCLUDED_NOTE, left + 12, y + 18);
+
+    // Footer
+    ctx.strokeStyle = "#DCE2EC";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(left, H - 96);
+    ctx.lineTo(W - 96, H - 96);
+    ctx.stroke();
+    ctx.fillStyle = "#758092";
+    ctx.font = "600 22px " + SANS;
+    ctx.fillText("농협유통 홍보팀", left, H - 58);
+    ctx.textAlign = "right";
+    ctx.fillText("2026 설 떡국 기획기사 · 총 16건 (13개 매체)", W - 96, H - 58);
+
+    var a = document.createElement("a");
+    a.href = c.toDataURL("image/png");
+    a.download = "농협유통_2026_설떡국_기획기사_목차_A4.png";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  };
+})();
+</script>
+
+</body>
+</html>
